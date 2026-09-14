@@ -24,6 +24,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0977-squares-of-a-sorted-array](https://github.com/klakshya007/dsa-vault-v2/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/klakshya007/dsa-vault-v2/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/klakshya007/dsa-vault-v2/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/klakshya007/dsa-vault-v2/tree/main/0455-assign-cookies/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/klakshya007/dsa-vault-v2/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/klakshya007/dsa-vault-v2/tree/main/0258-add-digits/) | Easy |
+| [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,4 +153,8 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/klakshya007/dsa-vault-v2/tree/main/1672-richest-customer-wealth/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
 <!---LeetCode Topics End-->
