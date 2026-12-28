@@ -16,6 +16,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/klakshya007/dsa-vault-v2/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/klakshya007/dsa-vault-v2/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/klakshya007/dsa-vault-v2/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/klakshya007/dsa-vault-v2/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/klakshya007/dsa-vault-v2/tree/master/0485-max-consecutive-ones) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0001-two-sum](https://github.com/klakshya007/dsa-vault-v2/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/klakshya007/dsa-vault-v2/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
 | [0496-next-greater-element-i](https://github.com/klakshya007/dsa-vault-v2/tree/main/0496-next-greater-element-i/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/klakshya007/dsa-vault-v2/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Sorting
@@ -64,6 +66,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0016-3sum-closest](https://github.com/klakshya007/dsa-vault-v2/tree/main/0016-3sum-closest/) | Medium |
 | [0075-sort-colors](https://github.com/klakshya007/dsa-vault-v2/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
 | [0455-assign-cookies](https://github.com/klakshya007/dsa-vault-v2/tree/main/0455-assign-cookies/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/klakshya007/dsa-vault-v2/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
