@@ -17,6 +17,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/klakshya007/dsa-vault-v2/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/klakshya007/dsa-vault-v2/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0283-move-zeroes](https://github.com/klakshya007/dsa-vault-v2/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/klakshya007/dsa-vault-v2/tree/main/0455-assign-cookies/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/klakshya007/dsa-vault-v2/tree/master/0485-max-consecutive-ones) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0141-linked-list-cycle](https://github.com/klakshya007/dsa-vault-v2/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/klakshya007/dsa-vault-v2/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/klakshya007/dsa-vault-v2/tree/main/0496-next-greater-element-i/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/klakshya007/dsa-vault-v2/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 ## Sorting
@@ -160,4 +162,8 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/klakshya007/dsa-vault-v2/tree/main/0219-contains-duplicate-ii/) | Easy |
 <!---LeetCode Topics End-->
