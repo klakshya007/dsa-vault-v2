@@ -57,6 +57,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/klakshya007/dsa-vault-v2/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/klakshya007/dsa-vault-v2/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0141-linked-list-cycle](https://github.com/klakshya007/dsa-vault-v2/tree/main/0141-linked-list-cycle/) | Easy |
 | [0169-majority-element](https://github.com/klakshya007/dsa-vault-v2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/klakshya007/dsa-vault-v2/tree/main/0217-contains-duplicate/) | Easy |
@@ -121,6 +122,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/klakshya007/dsa-vault-v2/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/klakshya007/dsa-vault-v2/tree/main/0020-valid-parentheses/) | Easy |
 | [0383-ransom-note](https://github.com/klakshya007/dsa-vault-v2/tree/main/0383-ransom-note/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/klakshya007/dsa-vault-v2/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
@@ -173,5 +175,6 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/klakshya007/dsa-vault-v2/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/klakshya007/dsa-vault-v2/tree/main/0219-contains-duplicate-ii/) | Easy |
 <!---LeetCode Topics End-->
