@@ -4,7 +4,7 @@ class Solution {
         Set<Character> set = new LinkedHashSet<>();
         for(int i=0;i<s.length();i++){
             char x = s.charAt(i);
-            if(!set.add(x)){
+            if(set.contains(x)){
                 Iterator<Character> it = set.iterator();
                 while(it.hasNext()){
                     char first = it.next();
