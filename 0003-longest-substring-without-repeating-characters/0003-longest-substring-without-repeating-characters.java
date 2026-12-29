@@ -1,16 +1,19 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
         int maxLength = 0;
-        Deque<Character> dq = new ArrayDeque<>();
+        Set<Character> set = new LinkedHashSet<>();
         for(int i=0;i<s.length();i++){
             char x = s.charAt(i);
-            if(dq.contains(x)){
-                while(true){
-                    if(dq.pollFirst()==x)break;
+            if(!set.add(x)){
+                Iterator<Character> it = set.iterator();
+                while(it.hasNext()){
+                    char first = it.next();
+                    it.remove();
+                    if(first==x)break;
                 }
             }
-            dq.offerLast(x);
-            int currLength = dq.size();
+            set.add(x);
+            int currLength = set.size();
             maxLength = Math.max(currLength, maxLength);
         }
         return maxLength;
