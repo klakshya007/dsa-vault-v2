@@ -25,6 +25,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | [0496-next-greater-element-i](https://github.com/klakshya007/dsa-vault-v2/tree/main/0496-next-greater-element-i/) | Easy |
 | [0860-lemonade-change](https://github.com/klakshya007/dsa-vault-v2/tree/main/0860-lemonade-change/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/klakshya007/dsa-vault-v2/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/klakshya007/dsa-vault-v2/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/klakshya007/dsa-vault-v2/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/klakshya007/dsa-vault-v2/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2974-minimum-number-game](https://github.com/klakshya007/dsa-vault-v2/tree/main/2974-minimum-number-game/) | Easy |
@@ -131,6 +132,7 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/klakshya007/dsa-vault-v2/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/klakshya007/dsa-vault-v2/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/klakshya007/dsa-vault-v2/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,4 +179,9 @@ A collection of LeetCode questions which I solved while solving the Striver's A2
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/klakshya007/dsa-vault-v2/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/klakshya007/dsa-vault-v2/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [1004-max-consecutive-ones-iii](https://github.com/klakshya007/dsa-vault-v2/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/klakshya007/dsa-vault-v2/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 <!---LeetCode Topics End-->
